@@ -227,31 +227,7 @@ document.getElementById("copyMessage").addEventListener("click", async () => {
   }
 });
 
-// PHOTO UPLOAD PREVIEW
-document.getElementById("photoUpload").addEventListener("change", event => {
-  const files = Array.from(event.target.files);
-  const photoGrid = document.getElementById("photoGrid");
 
-  if (!files.length) return;
-
-  photoGrid.innerHTML = "";
-
-  files.forEach(file => {
-    if (!file.type.startsWith("image/")) return;
-
-    const imageURL = URL.createObjectURL(file);
-    const img = document.createElement("img");
-
-    img.src = imageURL;
-    img.alt = "Birthday memory";
-
-    img.addEventListener("click", () => {
-      window.open(imageURL, "_blank");
-    });
-
-    photoGrid.appendChild(img);
-  });
-});
 
 // FINAL SURPRISE
 document.getElementById("finalBtn").addEventListener("click", () => {
