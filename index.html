@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Ali Jan | A Birthday Experience</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="noise"></div>
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+  <!-- Romantic Floating Background -->
+<!-- MIDNIGHT DREAM BACKGROUND -->
+<div class="dream-bg">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="moon-glow"></div>
+    <div class="stars"></div>
+
+    <div class="petals">
+        <span>✿</span>
+        <span>❀</span>
+        <span>✧</span>
+        <span>✿</span>
+        <span>❀</span>
+        <span>✧</span>
+        <span>✿</span>
+        <span>❀</span>
+    </div>
+</div>
+
+  <nav class="top-nav">
+    <a href="#home" class="brand">A<span>.</span></a>
+    <span class="nav-caption">A LITTLE WORLD FOR YOU</span>
+    <a href="#final" class="nav-link-custom">THE END <span>↗</span></a>
+  </nav>
+
+  <!-- INTRO -->
+  <section class="hero-section" id="home">
+    <div class="hero-content">
+      <p class="eyebrow"><span class="live-dot"></span> A SPECIAL TRANSMISSION FOR ALI JAN</p>
+      <h1>HEY, <span>JAAN.</span><br>THIS ONE'S<br>FOR YOU.</h1>
+      <p class="hero-description">
+        A little journey, a few memories, some silly questions
+        and a whole lot of love. Ready?
+      </p>
+      <button class="main-btn" id="enterBtn">ENTER YOUR WORLD <span>↗</span></button>
+      <p class="scroll-hint">SCROLL TO EXPLORE ↓</p>
+    </div>
+    <div class="hero-side-text">MADE WITH LOVE · JUST FOR YOU · 001</div>
+  </section>
+
+  <!-- MOOD -->
+  <section class="section mood-section" id="mood">
+    <div class="section-top">
+      <span class="section-number">01 / THE VIBE</span>
+      <span class="section-tag">CHOOSE YOUR EXPERIENCE</span>
+    </div>
+    <h2>What's your<br><span>mood today?</span></h2>
+    <p class="section-description">Choose wisely, birthday boy. Your vibe decides the message.</p>
+
+    <div class="mood-grid">
+      <button class="mood-card" data-mood="romantic">
+        <span class="mood-icon">♡</span>
+        <strong>ROMANTIC</strong>
+        <small>For the soft-hearted one</small>
+        <span class="card-arrow">↗</span>
+      </button>
+      <button class="mood-card" data-mood="funny">
+        <span class="mood-icon">☻</span>
+        <strong>FUNNY</strong>
+        <small>For the troublemaker</small>
+        <span class="card-arrow">↗</span>
+      </button>
+      <button class="mood-card" data-mood="cute">
+        <span class="mood-icon">✦</span>
+        <strong>CUTE</strong>
+        <small>For my favourite human</small>
+        <span class="card-arrow">↗</span>
+      </button>
+    </div>
+    <div class="result-panel" id="moodResult" aria-live="polite">YOUR MESSAGE WILL APPEAR HERE...</div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section story-section" id="story">
+    <div class="section-top">
+      <span class="section-number">02 / OUR LITTLE STORY</span>
+      <span class="section-tag">CHAPTERS OF US</span>
+    </div>
+    <h2>Some things are<br><span>worth remembering.</span></h2>
+    <p class="section-description">Tap each chapter to unlock a little message.</p>
+
+    <div class="timeline">
+      <button class="chapter active" data-chapter="0">
+        <span class="chapter-index">01</span>
+        <span class="chapter-title">THE BEGINNING</span>
+        <span class="chapter-symbol">＋</span>
+      </button>
+      <div class="chapter-content show">Every beautiful story has a beginning. And somehow, you became one of my favourite parts. ♡</div>
+
+      <button class="chapter" data-chapter="1">
+        <span class="chapter-index">02</span>
+        <span class="chapter-title">THE LITTLE THINGS</span>
+        <span class="chapter-symbol">＋</span>
+      </button>
+      <div class="chapter-content">It's not always the big moments. Sometimes it's your silly talks, random jokes and little ways of making me smile.</div>
+
+      <button class="chapter" data-chapter="2">
+        <span class="chapter-index">03</span>
+        <span class="chapter-title">MY FAVOURITE PERSON</span>
+        <span class="chapter-symbol">＋</span>
+      </button>
+      <div class="chapter-content">Out of all the people in this world, you have your own special place. Hamesha khush raho, jaan.</div>
+
+      <button class="chapter" data-chapter="3">
+        <span class="chapter-index">04</span>
+        <span class="chapter-title">WHAT'S NEXT?</span>
+        <span class="chapter-symbol">＋</span>
+      </button>
+      <div class="chapter-content">More laughter, more memories, more adventures and countless reasons to celebrate you. InshaAllah. ✨</div>
+    </div>
+  </section>
+
+  <!-- THIS OR THAT -->
+  <section class="section game-section" id="game">
+    <div class="section-top">
+      <span class="section-number">03 / QUICK GAME</span>
+      <span class="section-tag">NO THINKING TOO MUCH</span>
+    </div>
+    <h2>This <span>or</span> that?</h2>
+    <p class="section-description">Let's see what the birthday boy chooses.</p>
+
+    <div class="choice-box">
+      <p class="question-count" id="questionCount">QUESTION 01 / 05</p>
+      <h3 id="questionText">A long drive or a movie night?</h3>
+      <div class="choice-buttons">
+        <button class="choice-btn" id="choiceA">LONG DRIVE</button>
+        <span class="or-text">OR</span>
+        <button class="choice-btn" id="choiceB">MOVIE NIGHT</button>
+      </div>
+      <p id="choiceFeedback" class="game-feedback">MAKE YOUR CHOICE ↓</p>
+      <button id="nextQuestion" class="text-btn hidden">NEXT QUESTION →</button>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section quiz-section" id="quiz">
+    <div class="section-top">
+      <span class="section-number">04 / THE QUIZ</span>
+      <span class="section-tag">LET'S TEST YOU</span>
+    </div>
+    <h2>How well do<br><span>you know me?</span></h2>
+    <p class="section-description">A little quiz. Don't worry, no exam stress!</p>
+
+    <div class="quiz-box">
+      <p class="question-count" id="quizCount">QUESTION 01 / 03</p>
+      <h3 id="quizQuestion">What do I love more?</h3>
+      <div id="quizOptions" class="quiz-options">
+        <button class="quiz-option">Your attention</button>
+        <button class="quiz-option">Your jokes</button>
+        <button class="quiz-option">Both, obviously!</button>
+      </div>
+      <p id="quizFeedback" class="game-feedback" aria-live="polite"></p>
+      <button id="quizNext" class="text-btn hidden">NEXT →</button>
+      <div class="quiz-score hidden" id="quizScore"></div>
+    </div>
+  </section>
+
+  <!-- PASSWORD -->
+  <section class="section password-section" id="secret">
+    <div class="section-top">
+      <span class="section-number">05 / CLASSIFIED</span>
+      <span class="section-tag">TOP SECRET</span>
+    </div>
+    <div class="secret-card">
+      <div class="lock-icon">⌑</div>
+      <p class="eyebrow">RESTRICTED ACCESS</p>
+      <h2>A secret is<br><span>waiting for you.</span></h2>
+      <p>Enter the secret password to unlock a private message.</p>
+      <input type="password" id="secretPassword" placeholder="Enter password..." autocomplete="off">
+      <button class="main-btn" id="unlockBtn">UNLOCK MESSAGE ↗</button>
+      <p id="passwordFeedback" class="game-feedback" aria-live="polite"></p>
+      <div id="secretMessage" class="secret-message hidden">
+        <h3>YOU FOUND IT! ♡</h3>
+        <p>Jaan, you are a beautiful part of my world. Keep smiling, keep shining and never forget how special you are.</p>
+      </div>
+      <small class="password-hint">HINT: It's the nickname I call you. Password: jaan</small>
+    </div>
+  </section>
+
+  <!-- MESSAGE BUILDER -->
+  <section class="section builder-section" id="message">
+    <div class="section-top">
+      <span class="section-number">06 / YOUR MESSAGE</span>
+      <span class="section-tag">MAKE IT YOURS</span>
+    </div>
+    <h2>Build a little<br><span>birthday wish.</span></h2>
+    <p class="section-description">Choose one from each row and create your own message.</p>
+
+    <div class="builder-box">
+      <label for="wordOne">START WITH</label>
+      <select id="wordOne">
+        <option value="My favourite human">My favourite human</option>
+        <option value="Hey, jaan">Hey, jaan</option>
+        <option value="To the sweetest boy">To the sweetest boy</option>
+      </select>
+
+      <label for="wordTwo">ADD A WISH</label>
+      <select id="wordTwo">
+        <option value="may your life be full of happiness">may your life be full of happiness</option>
+        <option value="may all your dreams come true">may all your dreams come true</option>
+        <option value="may you always keep smiling">may you always keep smiling</option>
+      </select>
+
+      <label for="wordThree">END WITH</label>
+      <select id="wordThree">
+        <option value="You deserve the whole world. ♡">You deserve the whole world. ♡</option>
+        <option value="Never stop being you. ✨">Never stop being you. ✨</option>
+        <option value="Lots of love, always.">Lots of love, always.</option>
+      </select>
+
+      <button class="main-btn" id="buildMessage">CREATE MY WISH ↗</button>
+      <div class="built-message" id="builtMessage">YOUR MESSAGE WILL APPEAR HERE...</div>
+      <button class="text-btn hidden" id="copyMessage">COPY MY MESSAGE ↗</button>
+    </div>
+  </section>
+
+  <!-- PHOTO MEMORY -->
+  <section class="section photo-section" id="photos">
+    <div class="section-top">
+      <span class="section-number">07 / A LITTLE MEMORY WALL</span>
+      <span class="section-tag">YOUR PHOTOS</span>
+    </div>
+    <h2>Make this space<br><span>ours.</span></h2>
+    <p class="section-description">Add your favourite pictures to see them here.</p>
+    <label class="upload-btn" for="photoUpload">＋ ADD YOUR PHOTOS</label>
+    <input type="file" id="photoUpload" accept="image/*" multiple hidden>
+    <div class="photo-grid" id="photoGrid">
+      <div class="photo-placeholder">YOUR<br>MEMORY<br><span>01</span></div>
+      <div class="photo-placeholder">YOUR<br>FAVOURITE<br><span>02</span></div>
+      <div class="photo-placeholder">YOUR<br>SMILE<br><span>03</span></div>
+    </div>
+    <p class="photo-note">Photos are previewed in this browser only. They are not uploaded to a server.</p>
+  </section>
+
+<!-- LOVE LETTER SECTION -->
+<section class="love-letter-section section">
+    <div class="extra-container">
+        <p class="extra-label">A LITTLE PIECE OF MY HEART</p>
+        <h2>A Letter For <span>My Jaan</span></h2>
+        <p class="extra-subtitle">Some feelings are too beautiful to be kept inside...</p>
+
+        <details class="letter-card">
+            <summary>💌 Open Your Special Letter</summary>
+            <div class="letter-content">
+                <h3>My Dearest Ali Jan, ❤️</h3>
+                <p>
+                    I don't know where to begin, because no words will ever be
+                    enough to explain how special you are to me.
+                    You came into my life and made ordinary moments feel beautiful.
+                </p>
+                <p>
+                    Your smile, your little habits, your way of talking,
+                    and even the smallest things about you mean so much to me.
+                    Sometimes I just sit and think how lucky I am to have
+                    someone like you in my life.
+                </p>
+                <p>
+                    I may not always find the perfect words, and I may not
+                    always express my feelings properly, but please remember
+                    that you hold a very special place in my heart.
+                </p>
+                <p>
+                    On your birthday, I wish you endless happiness, success,
+                    peace, good health and all the beautiful things your heart
+                    desires. May every dream of yours come true.
+                </p>
+                <p>
+                    I want to celebrate not just this birthday, but many
+                    more birthdays with you. I want to see you grow,
+                    achieve your dreams and smile with all your heart.
+                </p>
+                <h3>Happy Birthday, My Jaan! ❤️</h3>
+                <p class="letter-sign">Always yours, with lots of love. 💗</p>
+            </div>
+        </details>
+    </div>
+</section>
+
+
+<!-- 10 REASONS SECTION -->
+<section class="reasons-section section">
+    <div class="extra-container">
+        <p class="extra-label">JUST A FEW OF MANY</p>
+        <h2>10 Reasons Why <span>You're Special</span></h2>
+
+        <div class="reasons-grid">
+            <div class="reason-card"><span>01</span><h3>Your Smile</h3><p>Because it makes my day better.</p></div>
+            <div class="reason-card"><span>02</span><h3>Your Heart</h3><p>Because you are special in your own way.</p></div>
+            <div class="reason-card"><span>03</span><h3>Your Voice</h3><p>Because hearing you makes me happy.</p></div>
+            <div class="reason-card"><span>04</span><h3>Your Care</h3><p>Because little things from you mean a lot.</p></div>
+            <div class="reason-card"><span>05</span><h3>Your Laugh</h3><p>Because it is one of my favourite sounds.</p></div>
+            <div class="reason-card"><span>06</span><h3>Your Presence</h3><p>Because everything feels better with you.</p></div>
+            <div class="reason-card"><span>07</span><h3>Your Kindness</h3><p>Because your little gestures matter.</p></div>
+            <div class="reason-card"><span>08</span><h3>Your Personality</h3><p>Because there is nobody quite like you.</p></div>
+            <div class="reason-card"><span>09</span><h3>Your Dreams</h3><p>Because I love seeing you achieve them.</p></div>
+            <div class="reason-card"><span>10</span><h3>Simply YOU</h3><p>Because being you is already enough.</p></div>
+        </div>
+    </div>
+</section>
+
+
+<!-- MY PROMISES SECTION -->
+<section class="promises-section section">
+    <div class="extra-container">
+        <p class="extra-label">FROM MY HEART</p>
+        <h2>My Little <span>Promises</span></h2>
+
+        <div class="promise-list">
+            <div>♡ I promise to celebrate your happiness.</div>
+            <div>♡ I promise to support your dreams.</div>
+            <div>♡ I promise to listen when you need someone.</div>
+            <div>♡ I promise to appreciate the little things about you.</div>
+            <div>♡ I promise to keep choosing kindness and understanding.</div>
+            <div>♡ I promise to remind you how special you are.</div>
+        </div>
+    </div>
+</section>
+
+
+<!-- OUR FUTURE DREAMS -->
+<section class="dreams-section section">
+    <div class="extra-container">
+        <p class="extra-label">A THOUSAND LITTLE DREAMS</p>
+        <h2>Someday, <span>Us Together</span> ✨</h2>
+
+        <div class="dream-card">
+            <p>🌙 More late-night conversations.</p>
+            <p>🌸 More silly moments and endless laughter.</p>
+            <p>☕ More little memories to look back on.</p>
+            <p>🎂 More birthdays to celebrate together.</p>
+            <p>🌍 More places, more adventures, more stories.</p>
+            <p>❤️ And a future filled with beautiful memories.</p>
+        </div>
+
+        <h3 class="dream-ending">My favourite dream is simply having more beautiful days with you. ❤️</h3>
+    </div>
+</section>
+
+
+  <!-- FINAL -->
+  <section class="final-section" id="final">
+    <p class="eyebrow">END OF TRANSMISSION</p>
+    <div class="final-star">✦</div>
+    <h2>HAPPY BIRTHDAY,<br><span>ALI JAN.</span></h2>
+    <p class="final-message">
+      Another year of you being you. I hope this year brings you peace,
+      success, endless smiles and everything your heart wishes for.
+      <br><br>
+      Hamesha khush raho, jaan. You deserve all the beautiful things in life. ♡
+    </p>
+    <button class="main-btn" id="finalBtn">ONE MORE THING ↗</button>
+    <p id="finalReveal" class="final-reveal hidden">No matter how many birthdays come, you'll always be my favourite notification. 😂❤️</p>
+    <p class="footer-note">DESIGNED WITH LOVE · FOR ALI JAN</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
